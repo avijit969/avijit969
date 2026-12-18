@@ -115,6 +115,9 @@ Working as a Software Developer at **MagicWebs**, building scalable web and mobi
   <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" width="49%" />
   <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive time" width="49%" />
 </p>
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=avijit969&theme=github-dark-blue&hide_border=true&timezone=Asia/Kolkata" alt="GitHub streak stats" width="100%" />
+</p>
 
 ## 📫 Let's Connect
 
