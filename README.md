@@ -25,20 +25,6 @@ Built full stack features using Go for backend microservices and Next.js for fro
 - **Avyakt 4.0 Branch Fest**: Official Website Developer (2025)
 - **Open Source**: Active contributor, consistently building and shipping open-source projects
 
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [CookMate](https://github.com/avijit969/cookmate) | Recipe discovery and sharing app with a community, auth, likes and comments, backed by a fast Bun + Hono API | React Native, Expo, TypeScript, Zustand, Bun, Hono |
-| [Kharcha](https://github.com/avijit969/kharcha) | Expense tracking for individuals and groups ("Khatas"): track daily spends and settle debts with friends | React Native, Expo, TypeScript, Supabase |
-| [Yumzio](https://github.com/avijit969/yumzio) | Food delivery platform connecting restaurants, delivery partners and customers, with real-time order tracking | Next.js, Expo, Supabase, Tailwind CSS |
-| [Devploy](https://github.com/avijit969/devploy) | Automated deployment pipeline to build, test and deploy apps with minimal manual work | Node.js, Docker, AWS, Redis |
-| [SignMate](https://github.com/avijit969/SignMate) | Sign language learning app with tutorials, quizzes and visual aids for the deaf and mute community | React Native, Expo, Supabase, JavaScript |
-| [Vidyasetu AI](https://github.com/avijit969/vidyasetu-ai) | AI ed-tech platform with personalized learning paths and automated doubt resolution | React, Python, FastAPI, OpenAI API |
-| [CropMate](https://github.com/avijit969/cropmate_mobile) | Mobile assistant that detects crop diseases from photos using computer vision and gives actionable advice | React Native, TensorFlow, Python, Flask |
-
-👉 [View all repositories](https://github.com/avijit969?tab=repositories)
-
 ## 🔧 Technical Expertise
 
 ### 💻 Languages
