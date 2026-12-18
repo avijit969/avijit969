@@ -1,6 +1,8 @@
 # Hello, Coders! 👋
 
-Welcome to my GitHub profile! I'm Abhijit Pradhan, a passionate developer with interests in Web Development, Android Development, and Data Structures & Algorithms (DSA). Here you'll find a mix of personal projects, contributions, and the occasional random idea.
+Welcome to my GitHub profile! I'm **Abhijit Pradhan**, a **Full Stack Developer & AI Enthusiast** who builds web and mobile apps end to end, from the UI to the backend and cloud. Here you'll find a mix of personal projects, contributions, and the occasional random idea.
+
+🌐 **Portfolio:** [abhijitpradhan.site](https://abhijitpradhan.site)
 
 ## 🔧 Technologies & Tools
 ### 💻 Programming Languages
@@ -40,7 +42,7 @@ Welcome to my GitHub profile! I'm Abhijit Pradhan, a passionate developer with i
 
 ## 🌱 Current Focus
 
-I'm currently diving deep into MERN and exploring Machine learning , Artificial intelligence.
+I'm building full stack web and mobile products, and exploring AI: LLMs, AI agents and Machine Learning.
 
 ## 📈 GitHub Stats
 
