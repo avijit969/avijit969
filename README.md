@@ -64,7 +64,7 @@ Built full stack features using Go for backend microservices and Next.js for fro
 
 ## 🌱 Current Focus
 
-Working as a Software Developer at **MagicWebs**, building scalable web and mobile products with Go, Zig, Bun, Hono and Next.js, and exploring AI. I'm also open to new opportunities.
+Working as a Software Developer at **MagicWebs**, building scalable web and mobile products with Go, Zig, Bun, Hono and Next.js, and exploring AI.
 
 ## 📈 GitHub Stats
 
